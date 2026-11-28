@@ -5,7 +5,7 @@
  Every year, the graduating member of Waterloo Rocketry would build an
  experimental project for the team. This year, we are building a liquid oxygen
  ethanol rocket engine with a thrust vector control.
- The [full design report](res/img/FYDP_2025_Final_Report.pdf) includes the
+ The [full design report](res/img/fydp/FYDP_2025_Final_Report.pdf) includes the
  design detail of the entire project. The main contribution I had were:
 
 ## Engine Test Stand
