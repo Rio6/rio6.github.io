@@ -5,7 +5,7 @@
 
 學校金工課需要想個東西來做，想說來做做望遠鏡。望遠鏡我好幾年前在[吳俊輝教授的望遠鏡DIY營隊](https://web.archive.org/web/20160316214002/https://www.ylib.com/scientific/activity/201311Telescopediy/index.htm)有做過，不過那次是按著已經設計好的規格把材料拼裝起來，這次我想要自己設計和計算尺寸。
 
-因為是金工課，當然是做金屬製望遠鏡。網路上逛了逛找到了這個 [Gary Seronik 做的望遠鏡](https://garyseronik.com/a-converted-starblast-travelscope/)。看起來蠻不錯的，所以我也用了同種設計。不過他的主鏡大小只有4 1/2"，然後我前一個望遠鏡已經是114mm口徑了，所以想做個大一點的。拿張紙算算再拿個尺比比後決定用75mm口徑，焦距150mm的主鏡。[Newt for the Web](https://stellafane.org/tm/newt-web/newt-web.html) 跟 [Diagonal Off-Axis Illumination Calculator](http://www.bbastrodesigns.com/diagonal.htm) 在算尺寸時也很有用。
+因為是金工課，當然是做金屬製望遠鏡。網路上逛了逛找到了這個 [Gary Seronik 做的望遠鏡](https://garyseronik.com/a-converted-starblast-travelscope/)。看起來蠻不錯的，所以我也用了同種設計。不過他的主鏡大小只有4 1/2"，然後我前一個望遠鏡已經是114mm口徑了，所以想做個大一點的。拿張紙算算再拿個尺比比後決定用150mm口徑，焦距750mm的主鏡。[Newt for the Web](https://stellafane.org/tm/newt-web/newt-web.html) 跟 [Diagonal Off-Axis Illumination Calculator](http://www.bbastrodesigns.com/diagonal.htm) 在算尺寸時也很有用。
 
 <center>紙上算算的過程</center>
 ![](img/telescope/sketch1.jpg =32%x*)
@@ -23,7 +23,7 @@
 ![](img/telescope/secondary.jpg =100%x*)
 </div>
 
-鏡面的部份由於我沒自己磨過，也沒有器材，所以從[AgenaAstro](https://agenaastro.com/)買了一個GSO 6" f/5的主鏡加50mm副鏡。目鏡淘寶上買。
+鏡面的部份由於我沒自己磨過，也沒有器材，所以從[AgenaAstro](https://agenaastro.com/)買了一個GSO 6" f/5的主鏡加31mm副鏡。目鏡淘寶上買。
 
 對焦器花了我比較多時間。本來我打算用3D印表機印一個以折疊方式來對焦的對焦器，可是印出來的結果太晃了很難用，而且轉盤的設計跟本沒辦法移動對焦。這時剛好遇到病毒流行學校關門，3D印表機也沒得用了，沒辦法印第二版。家裡也沒看到什麼能用的來做 Crayford 對焦器，到最後乾脆直接拿水管轉接頭來用，還算是可以用。
 

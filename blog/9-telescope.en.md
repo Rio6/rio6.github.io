@@ -23,7 +23,7 @@ The structure of the telescope is pretty simple. Rolling two pieces of aluminum 
 ![](img/telescope/secondary.jpg =100%x*)
 </div>
 
-Since I've never grinded a mirror myself, and I don't have tools for that, I bought them on [AgenaAstro](https://agenaastro.com/) - a GSO 6" f/5 primary and a 50mm seconday. And I got some eye pieces from Taobao.
+Since I've never grinded a mirror myself, and I don't have tools for that, I bought them on [AgenaAstro](https://agenaastro.com/) - a GSO 6" f/5 primary and a 31mm secondary. And I got some eye pieces from Taobao.
 
 Making the focuser took me longer. I originally wanted to use 3D printer to print a folding focuser. But my first design wiggles too much, and the knob couldn't even move the focuser. Plus, a pandemic just happened and shut down the school, so no more 3D printing for me to make an updated version. Didn't find much materials to make a simple Crayford focuser at home either, so ended up using a pipe adapter as a focuser. Works good enough.
 
